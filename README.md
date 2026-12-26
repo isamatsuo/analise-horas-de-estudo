@@ -20,8 +20,13 @@ Python, pandas e matplotlib, no Google Colab.
 ![Horas por semana](horas_por_semana.png)
 
 ## Conclusões
-- Japonês é a matéria com mais horas registradas (2h), seguida de Python (1,5h).
+Período analisado: 18/11/2026 a 10/12/2026 (25,5h no total).
+
+- Japonês concentrou a maior parte do tempo: 19h (cerca de 75%).
+- Depois vêm Legislação de Trânsito (2,5h), Python (2h) e Direção Defensiva (2h).
+- As horas por semana caíram de 9,5h na primeira para 4h nas duas últimas.
 
 ## Próximos passos
-- Continuar registrando por 3 a 4 semanas
-- Comparar teoria e prática
+- Retomar os registros
+- Reservar mais tempo para Python
+- Comparar teoria e prática quando houver mais registros teóricos
