@@ -24,7 +24,7 @@ Período analisado: 18/11/2026 a 10/12/2026 (25,5h no total).
 
 - Japonês concentrou a maior parte do tempo: 19h (cerca de 75%).
 - Depois vêm Legislação de Trânsito (2,5h), Python (2h) e Direção Defensiva (2h).
-- As horas por semana caíram de 9,5h na primeira para 4h nas duas últimas.
+- As horas por semana caíram de 9,5h na primeira semana para 4h em cada uma das duas últimas.
 
 ## Próximos passos
 - Retomar os registros
